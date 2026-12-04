@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it using the following metadata."
+
+title: "QUANTUM-FQHE-TORUS"
+type: software
+
+authors:
+  - family-names: "Fernández Expósito"
+    given-names: "Sergio"
+    affiliation: "Donostia International Physics Center (DIPC) and University of the Basque Country (UPV/EHU)"
+    orcid: "https://orcid.org/0009-0004-9368-5754"
+
+  - family-names: "Jornet-Somoza"
+    given-names: "Joaquim"
+    affiliation: "General Research Services (SGIker), University of the Basque Country (UPV/EHU)"
+    orcid: "https://orcid.org/0000-0002-6721-1393"
+
+  - family-names: "Guerrero-Avilés"
+    given-names: "Raúl"
+    affiliation: "TECNALIA, Basque Research and Technology Alliance (BRTA)"
+    orcid: "https://orcid.org/0000-0001-5856-8000"
+
+version: "1.0.0"
+
+license: MIT
+
+repository-code: "https://github.com/sfexposito/QUANTUM-FQHE-TORUS"
+
+abstract: >
+  Python software accompanying the manuscript
+  "Variational Reconstruction of Fractional Quantum Hall
+  Manifolds on Quantum Hardware".
+  The package provides tools for constructing fractional
+  quantum Hall Hamiltonians in spherical and toroidal
+  geometries, implementing variational quantum algorithms,
+  designing particle-number-preserving quantum circuits,
+  and reproducing numerical and quantum hardware calculations.
+
+keywords:
+  - Fractional quantum Hall effect
+  - Quantum computing
+  - Quantum many-body physics
+  - Topological phases
+  - Haldane pseudopotential
+  - Variational quantum eigensolver
+  - Variational quantum deflation
+  - Quantum hardware
+  - Qiskit
