@@ -1,5 +1,7 @@
 # Fractional quantum Hall variational circuits
 
+[![DOI](https://zenodo.org/badge/github/1481928877.svg)](https://doi.org/10.5281/zenodo.24836610)
+
 Construct Haldane pseudopotentials on the sphere and periodic torus, diagonalize fixed-particle sectors, and optimize number-conserving circuits. The notebooks cover ideal statevectors, finite-shot Aer, IBM Quantum configuration, and RI-GARD warm starts.
 
 ## Install
