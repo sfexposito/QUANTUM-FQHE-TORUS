@@ -56,4 +56,10 @@ For development tests, install with `pip install '.[test]'` or `uv pip install '
 
 ## Citation and distribution
 
-The associated manuscript is *Variational Reconstruction of Fractional Quantum Hall Manifolds on Quantum Hardware*. The software citation, final bibliographic record and distribution license are pending owner approval.
+This software accompanies the manuscript *Variational Reconstruction of Fractional Quantum Hall Manifolds on Quantum Hardware*.
+
+If you use this software in your research, please cite the software archived on [Zenodo](https://doi.org/10.5281/zenodo.24836610). Citation metadata are provided in [CITATION.cff](CITATION.cff).
+
+The associated experimental dataset is deposited in the [DIPC Data Repository](https://doi.org/10.82518/KI0FVE).
+
+This software is distributed under the [MIT License](LICENSE).
